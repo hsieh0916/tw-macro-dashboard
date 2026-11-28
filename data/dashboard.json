@@ -15236,7 +15236,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-11-27T18:39:56Z",
+    "generated_at": "2026-11-28T17:19:22Z",
     "warnings": [
       "pmi_outlook：本次未能自動擷取到最新一期數值，已沿用前次資料（來源網頁格式可能變動）"
     ],
@@ -15298,7 +15298,7 @@
   "cnn_fear_greed": {
     "score": 24.9,
     "rating": "extreme fear",
-    "timestamp": "2026-11-27T18:25:32+00:00",
+    "timestamp": "2026-11-27T23:59:59+00:00",
     "previous_close": 15.6,
     "previous_1_week": 18.6,
     "previous_1_month": 32.9,
@@ -15329,7 +15329,7 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 19.2,
+        "score": 19.4,
         "rating": "extreme fear"
       }
     },
