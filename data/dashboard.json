@@ -15264,10 +15264,8 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-04T17:41:18Z",
-    "warnings": [
-      "taiwan_fear_greed：僅 6/7 個分項本次成功計算，其餘沿用/留空"
-    ],
+    "generated_at": "2026-12-05T17:42:15Z",
+    "warnings": [],
     "sources": {
       "gdp": {
         "name": "行政院主計總處—國民所得統計常用資料(季)",
@@ -15324,32 +15322,32 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 40.9,
+    "score": 39.8,
     "rating": "fear",
-    "timestamp": "2026-12-04T17:39:00+00:00",
+    "timestamp": "2026-12-04T23:59:54+00:00",
     "previous_close": 47.1,
     "previous_1_week": 29.5,
     "previous_1_month": 34.2,
     "previous_1_year": 36.0,
     "components": {
       "market_momentum": {
-        "score": 10.2,
+        "score": 8.8,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 32.4,
+        "score": 32.2,
         "rating": "fear"
       },
       "stock_price_breadth": {
-        "score": 58.6,
+        "score": 58,
         "rating": "greed"
       },
       "put_call_options": {
-        "score": 54.4,
+        "score": 50.2,
         "rating": "neutral"
       },
       "junk_bond_demand": {
-        "score": 23.8,
+        "score": 24.4,
         "rating": "extreme fear"
       },
       "market_volatility": {
@@ -15357,15 +15355,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 56.6,
+        "score": 55.2,
         "rating": "greed"
       }
     },
     "historical": [
-      {
-        "date": "2025-12-04",
-        "score": 36.0
-      },
       {
         "date": "2025-12-05",
         "score": 38.1
@@ -16368,18 +16362,18 @@
       },
       {
         "date": "2026-12-04",
-        "score": 40.9
+        "score": 39.8
       },
       {
         "date": "2026-12-04",
-        "score": 40.9
+        "score": 39.8
       }
     ]
   },
   "taiwan_fear_greed": {
-    "score": 24.9,
-    "rating": "extreme fear",
-    "components_available": 6,
+    "score": 28.6,
+    "rating": "fear",
+    "components_available": 7,
     "components_total": 7,
     "components": {
       "momentum": {
@@ -16394,7 +16388,11 @@
         "new_highs": 14,
         "new_lows": 25
       },
-      "put_call": null,
+      "put_call": {
+        "score": 51.0,
+        "put_call_ratio_pct": 99.04,
+        "date": "2026-12-04"
+      },
       "capital_flow": {
         "score": 0.0,
         "net_20d_100m": -5683.5
@@ -16689,7 +16687,7 @@
       },
       {
         "date": "2026-12-04",
-        "score": 24.9
+        "score": 28.6
       }
     ]
   },
