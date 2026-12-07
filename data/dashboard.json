@@ -12459,14 +12459,10 @@
       },
       {
         "period": "2026-12",
-        "close": 40963.5
+        "close": 38886.3
       }
     ],
     "daily_recent": [
-      {
-        "date": "2025-11-10",
-        "close": 27869.51
-      },
       {
         "date": "2025-11-11",
         "close": 27784.95
@@ -13502,6 +13498,10 @@
       {
         "date": "2026-12-04",
         "close": 40963.46
+      },
+      {
+        "date": "2026-12-07",
+        "close": 38886.28
       }
     ]
   },
@@ -14224,7 +14224,7 @@
     },
     {
       "period": "2026-12",
-      "net_ntd_100m": -53.5
+      "net_ntd_100m": -160.6
     }
   ],
   "fx_usdtwd": [
@@ -15234,7 +15234,7 @@
     },
     {
       "period": "2026-12",
-      "usdtwd": 33.02
+      "usdtwd": 32.96
     }
   ],
   "pmi_outlook": [
@@ -15264,7 +15264,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-06T17:37:47Z",
+    "generated_at": "2026-12-07T22:26:30Z",
     "warnings": [],
     "sources": {
       "gdp": {
@@ -15322,32 +15322,32 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 39.8,
+    "score": 32.0,
     "rating": "fear",
-    "timestamp": "2026-12-04T23:59:54+00:00",
-    "previous_close": 47.1,
-    "previous_1_week": 29.5,
-    "previous_1_month": 34.2,
-    "previous_1_year": 36.0,
+    "timestamp": "2026-12-07T22:07:57+00:00",
+    "previous_close": 39.8,
+    "previous_1_week": 30.0,
+    "previous_1_month": 24.4,
+    "previous_1_year": 38.1,
     "components": {
       "market_momentum": {
-        "score": 8.8,
+        "score": 5.6,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 32.2,
+        "score": 31.6,
         "rating": "fear"
       },
       "stock_price_breadth": {
-        "score": 58,
+        "score": 58.8,
         "rating": "greed"
       },
       "put_call_options": {
-        "score": 50.2,
-        "rating": "neutral"
+        "score": 39.6,
+        "rating": "fear"
       },
       "junk_bond_demand": {
-        "score": 24.4,
+        "score": 16.8,
         "rating": "extreme fear"
       },
       "market_volatility": {
@@ -15355,8 +15355,8 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 55.2,
-        "rating": "greed"
+        "score": 21.4,
+        "rating": "extreme fear"
       }
     },
     "historical": [
@@ -16358,54 +16358,58 @@
       },
       {
         "date": "2026-12-04",
-        "score": 39.8
+        "score": 33.7
       },
       {
-        "date": "2026-12-04",
-        "score": 39.8
+        "date": "2026-12-07",
+        "score": 32.0
+      },
+      {
+        "date": "2026-12-07",
+        "score": 32.0
       }
     ]
   },
   "taiwan_fear_greed": {
-    "score": 28.6,
-    "rating": "fear",
+    "score": 16.1,
+    "rating": "extreme fear",
     "components_available": 7,
     "components_total": 7,
     "components": {
       "momentum": {
-        "score": 6.5,
-        "vs_ma125_pct": -8.7
+        "score": 0.0,
+        "vs_ma125_pct": -13.23
       },
       "strength": {
-        "score": 35.9,
+        "score": 7.6,
         "status": "accumulating",
-        "days_collected": 70,
+        "days_collected": 71,
         "days_needed": 250,
-        "new_highs": 14,
-        "new_lows": 25
+        "new_highs": 9,
+        "new_lows": 110
       },
       "put_call": {
-        "score": 51.0,
-        "put_call_ratio_pct": 99.04,
-        "date": "2026-12-04"
+        "score": 70.6,
+        "put_call_ratio_pct": 79.43,
+        "date": "2026-12-07"
       },
       "capital_flow": {
         "score": 0.0,
-        "net_20d_100m": -5683.5
+        "net_20d_100m": -4890.0
       },
       "volatility": {
         "score": 0.0,
-        "realized_vol_annualized_pct": 63.0
+        "realized_vol_annualized_pct": 63.1
       },
       "safe_haven": {
-        "score": 79.1,
-        "taiex_20d_pct": 3.18,
-        "bond_20d_pct": -2.64
+        "score": 26.2,
+        "taiex_20d_pct": -6.66,
+        "bond_20d_pct": -1.91
       },
       "breadth": {
-        "score": 27.8,
-        "advances": 275,
-        "declines": 715
+        "score": 8.1,
+        "advances": 85,
+        "declines": 966
       }
     },
     "historical": [
@@ -16684,6 +16688,10 @@
       {
         "date": "2026-12-04",
         "score": 28.6
+      },
+      {
+        "date": "2026-12-07",
+        "score": 16.1
       }
     ]
   },
@@ -18025,1144 +18033,1149 @@
     "pe_ratio": {
       "name": "本益比均值回歸",
       "method": "以整體上市公司本益比（股價÷每股盈餘）的歷史均值為錨，假設本益比會回歸長期均值，反推指數回到均值本益比時對應的水準——傳統上最常見的股市評價角度",
-      "estimated_index": 37937.0,
-      "actual_index": 45212.0,
-      "latest_period": "2026-10",
-      "deviation_pct": 19.2,
-      "current_ratio_pct": 24.9,
+      "estimated_index": 42918.0,
+      "actual_index": 41120.0,
+      "latest_period": "2026-11",
+      "deviation_pct": -4.2,
+      "current_ratio_pct": 20.0,
       "average_ratio_pct": 20.9,
-      "sample_quarters": 226,
+      "sample_quarters": 227,
       "sample_unit": "月",
       "historical": [
         {
           "period": "2007-04",
           "actual": 7875.4,
-          "fitted": 9204.9
+          "fitted": 9203.2
         },
         {
           "period": "2007-05",
           "actual": 8144.9,
-          "fitted": 9220.9
+          "fitted": 9219.2
         },
         {
           "period": "2007-06",
           "actual": 8883.2,
-          "fitted": 9168.2
+          "fitted": 9166.5
         },
         {
           "period": "2007-07",
           "actual": 9287.2,
-          "fitted": 9125.7
+          "fitted": 9124.0
         },
         {
           "period": "2007-08",
           "actual": 8982.2,
-          "fitted": 10033.0
+          "fitted": 10031.2
         },
         {
           "period": "2007-09",
           "actual": 9476.5,
-          "fitted": 10156.5
+          "fitted": 10154.7
         },
         {
           "period": "2007-10",
           "actual": 9711.4,
-          "fitted": 11498.6
+          "fitted": 11496.5
         },
         {
           "period": "2007-11",
           "actual": 8586.4,
-          "fitted": 11688.9
+          "fitted": 11686.8
         },
         {
           "period": "2007-12",
           "actual": 8506.3,
-          "fitted": 11617.7
+          "fitted": 11615.6
         },
         {
           "period": "2008-01",
           "actual": 7521.1,
-          "fitted": 11589.3
+          "fitted": 11587.1
         },
         {
           "period": "2008-02",
           "actual": 8412.8,
-          "fitted": 11527.7
+          "fitted": 11525.5
         },
         {
           "period": "2008-03",
           "actual": 8572.6,
-          "fitted": 11549.8
+          "fitted": 11547.7
         },
         {
           "period": "2008-04",
           "actual": 8919.9,
-          "fitted": 12467.6
+          "fitted": 12465.3
         },
         {
           "period": "2008-05",
           "actual": 8619.1,
-          "fitted": 12293.7
+          "fitted": 12291.4
         },
         {
           "period": "2008-06",
           "actual": 7523.5,
-          "fitted": 12280.8
+          "fitted": 12278.5
         },
         {
           "period": "2008-07",
           "actual": 7024.1,
-          "fitted": 12270.2
+          "fitted": 12267.9
         },
         {
           "period": "2008-08",
           "actual": 7046.1,
-          "fitted": 11758.5
+          "fitted": 11756.3
         },
         {
           "period": "2008-09",
           "actual": 5719.3,
-          "fitted": 11794.0
+          "fitted": 11791.8
         },
         {
           "period": "2008-10",
           "actual": 4870.7,
-          "fitted": 9985.0
+          "fitted": 9983.1
         },
         {
           "period": "2008-11",
           "actual": 4460.5,
-          "fitted": 9786.9
+          "fitted": 9785.1
         },
         {
           "period": "2008-12",
           "actual": 4591.2,
-          "fitted": 9796.1
+          "fitted": 9794.3
         },
         {
           "period": "2009-01",
           "actual": 4248.0,
-          "fitted": 9815.0
+          "fitted": 9813.2
         },
         {
           "period": "2009-02",
           "actual": 4557.1,
-          "fitted": 9833.8
+          "fitted": 9831.9
         },
         {
           "period": "2009-03",
           "actual": 5210.8,
-          "fitted": 7844.4
+          "fitted": 7842.9
         },
         {
           "period": "2009-04",
           "actual": 5992.6,
-          "fitted": 2997.0
+          "fitted": 2996.5
         },
         {
           "period": "2009-05",
           "actual": 6890.4,
-          "fitted": 2319.4
+          "fitted": 2318.9
         },
         {
           "period": "2009-06",
           "actual": 6432.2,
-          "fitted": 2315.7
+          "fitted": 2315.3
         },
         {
           "period": "2009-07",
           "actual": 7077.7,
-          "fitted": 2329.9
+          "fitted": 2329.5
         },
         {
           "period": "2009-08",
           "actual": 6825.9,
-          "fitted": 1375.4
+          "fitted": 1375.2
         },
         {
           "period": "2009-09",
           "actual": 7509.2,
-          "fitted": 1567.5
+          "fitted": 1567.2
         },
         {
           "period": "2009-10",
           "actual": 7340.1,
-          "fitted": 2079.1
+          "fitted": 2078.8
         },
         {
           "period": "2009-11",
           "actual": 7582.2,
-          "fitted": 1618.6
+          "fitted": 1618.3
         },
         {
           "period": "2009-12",
           "actual": 8188.1,
-          "fitted": 1548.9
+          "fitted": 1548.6
         },
         {
           "period": "2010-01",
           "actual": 7640.4,
-          "fitted": 1281.0
+          "fitted": 1280.7
         },
         {
           "period": "2010-02",
           "actual": 7436.1,
-          "fitted": 1459.3
+          "fitted": 1459.0
         },
         {
           "period": "2010-03",
           "actual": 7920.1,
-          "fitted": 4101.3
+          "fitted": 4100.5
         },
         {
           "period": "2010-04",
           "actual": 8004.2,
-          "fitted": 9293.1
+          "fitted": 9291.3
         },
         {
           "period": "2010-05",
           "actual": 7374.0,
-          "fitted": 9459.6
+          "fitted": 9457.8
         },
         {
           "period": "2010-06",
           "actual": 7329.4,
-          "fitted": 9519.1
+          "fitted": 9517.4
         },
         {
           "period": "2010-07",
           "actual": 7760.6,
-          "fitted": 9545.6
+          "fitted": 9543.8
         },
         {
           "period": "2010-08",
           "actual": 7616.3,
-          "fitted": 11215.3
+          "fitted": 11213.2
         },
         {
           "period": "2010-09",
           "actual": 8237.8,
-          "fitted": 11207.1
+          "fitted": 11205.0
         },
         {
           "period": "2010-10",
           "actual": 8287.1,
-          "fitted": 11844.4
+          "fitted": 11842.2
         },
         {
           "period": "2010-11",
           "actual": 8372.5,
-          "fitted": 11757.5
+          "fitted": 11755.3
         },
         {
           "period": "2010-12",
           "actual": 8972.5,
-          "fitted": 11696.7
+          "fitted": 11694.6
         },
         {
           "period": "2011-01",
           "actual": 9145.4,
-          "fitted": 11653.3
+          "fitted": 11651.1
         },
         {
           "period": "2011-02",
           "actual": 8599.6,
-          "fitted": 11608.7
+          "fitted": 11606.5
         },
         {
           "period": "2011-03",
           "actual": 8683.3,
-          "fitted": 12008.5
+          "fitted": 12006.3
         },
         {
           "period": "2011-04",
           "actual": 9007.9,
-          "fitted": 11312.6
+          "fitted": 11310.6
         },
         {
           "period": "2011-05",
           "actual": 8988.8,
-          "fitted": 11467.7
+          "fitted": 11465.6
         },
         {
           "period": "2011-06",
           "actual": 8652.6,
-          "fitted": 11414.9
+          "fitted": 11412.8
         },
         {
           "period": "2011-07",
           "actual": 8644.2,
-          "fitted": 11396.6
+          "fitted": 11394.5
         },
         {
           "period": "2011-08",
           "actual": 7741.4,
-          "fitted": 10477.2
+          "fitted": 10475.3
         },
         {
           "period": "2011-09",
           "actual": 7225.4,
-          "fitted": 10784.0
+          "fitted": 10782.0
         },
         {
           "period": "2011-10",
           "actual": 7587.7,
-          "fitted": 9455.3
+          "fitted": 9453.5
         },
         {
           "period": "2011-11",
           "actual": 6904.1,
-          "fitted": 9441.8
+          "fitted": 9440.0
         },
         {
           "period": "2011-12",
           "actual": 7072.1,
-          "fitted": 9383.1
+          "fitted": 9381.4
         },
         {
           "period": "2012-01",
           "actual": 7517.1,
-          "fitted": 9389.7
+          "fitted": 9387.9
         },
         {
           "period": "2012-02",
           "actual": 8121.4,
-          "fitted": 9377.1
+          "fitted": 9375.3
         },
         {
           "period": "2012-03",
           "actual": 7933.0,
-          "fitted": 8021.2
+          "fitted": 8019.8
         },
         {
           "period": "2012-04",
           "actual": 7501.7,
-          "fitted": 6904.1
+          "fitted": 6902.8
         },
         {
           "period": "2012-05",
           "actual": 7301.5,
-          "fitted": 7045.4
+          "fitted": 7044.1
         },
         {
           "period": "2012-06",
           "actual": 7296.3,
-          "fitted": 7037.2
+          "fitted": 7035.9
         },
         {
           "period": "2012-07",
           "actual": 7270.5,
-          "fitted": 6992.9
+          "fitted": 6991.6
         },
         {
           "period": "2012-08",
           "actual": 7397.1,
-          "fitted": 6321.0
+          "fitted": 6319.8
         },
         {
           "period": "2012-09",
           "actual": 7715.2,
-          "fitted": 6399.3
+          "fitted": 6398.1
         },
         {
           "period": "2012-10",
           "actual": 7166.1,
-          "fitted": 6659.7
+          "fitted": 6658.5
         },
         {
           "period": "2012-11",
           "actual": 7580.2,
-          "fitted": 6832.0
+          "fitted": 6830.7
         },
         {
           "period": "2012-12",
           "actual": 7699.5,
-          "fitted": 6816.1
+          "fitted": 6814.9
         },
         {
           "period": "2013-01",
           "actual": 7850.0,
-          "fitted": 6839.3
+          "fitted": 6838.1
         },
         {
           "period": "2013-02",
           "actual": 7898.0,
-          "fitted": 7003.7
+          "fitted": 7002.4
         },
         {
           "period": "2013-03",
           "actual": 7918.6,
-          "fitted": 7799.3
+          "fitted": 7797.8
         },
         {
           "period": "2013-04",
           "actual": 8093.7,
-          "fitted": 7791.9
+          "fitted": 7790.4
         },
         {
           "period": "2013-05",
           "actual": 8254.8,
-          "fitted": 8578.9
+          "fitted": 8577.3
         },
         {
           "period": "2013-06",
           "actual": 8062.2,
-          "fitted": 8574.8
+          "fitted": 8573.2
         },
         {
           "period": "2013-07",
           "actual": 8107.9,
-          "fitted": 8536.6
+          "fitted": 8535.0
         },
         {
           "period": "2013-08",
           "actual": 8021.9,
-          "fitted": 9246.9
+          "fitted": 9245.2
         },
         {
           "period": "2013-09",
           "actual": 8173.9,
-          "fitted": 9263.8
+          "fitted": 9262.1
         },
         {
           "period": "2013-10",
           "actual": 8450.1,
-          "fitted": 9212.3
+          "fitted": 9210.6
         },
         {
           "period": "2013-11",
           "actual": 8406.8,
-          "fitted": 10022.0
+          "fitted": 10020.2
         },
         {
           "period": "2013-12",
           "actual": 8611.5,
-          "fitted": 9981.5
+          "fitted": 9979.7
         },
         {
           "period": "2014-01",
           "actual": 8462.6,
-          "fitted": 9575.4
+          "fitted": 9573.6
         },
         {
           "period": "2014-02",
           "actual": 8639.6,
-          "fitted": 9691.8
+          "fitted": 9690.0
         },
         {
           "period": "2014-03",
           "actual": 8849.3,
-          "fitted": 10543.5
+          "fitted": 10541.6
         },
         {
           "period": "2014-04",
           "actual": 8791.4,
-          "fitted": 10546.7
+          "fitted": 10544.7
         },
         {
           "period": "2014-05",
           "actual": 9075.9,
-          "fitted": 10691.7
+          "fitted": 10689.7
         },
         {
           "period": "2014-06",
           "actual": 9393.1,
-          "fitted": 10686.1
+          "fitted": 10684.1
         },
         {
           "period": "2014-11",
           "actual": 9187.1,
-          "fitted": 12588.6
+          "fitted": 12586.3
         },
         {
           "period": "2014-12",
           "actual": 9307.3,
-          "fitted": 12621.0
+          "fitted": 12618.7
         },
         {
           "period": "2015-01",
           "actual": 9361.9,
-          "fitted": 12597.0
+          "fitted": 12594.7
         },
         {
           "period": "2015-02",
           "actual": 9622.1,
-          "fitted": 12972.2
+          "fitted": 12969.8
         },
         {
           "period": "2015-03",
           "actual": 9586.4,
-          "fitted": 12751.4
+          "fitted": 12749.0
         },
         {
           "period": "2015-04",
           "actual": 9820.0,
-          "fitted": 12769.7
+          "fitted": 12767.3
         },
         {
           "period": "2015-05",
           "actual": 9701.1,
-          "fitted": 13416.0
+          "fitted": 13413.5
         },
         {
           "period": "2015-06",
           "actual": 9323.0,
-          "fitted": 13389.0
+          "fitted": 13386.6
         },
         {
           "period": "2015-07",
           "actual": 8665.3,
-          "fitted": 13362.2
+          "fitted": 13359.8
         },
         {
           "period": "2015-08",
           "actual": 8174.9,
-          "fitted": 13620.5
+          "fitted": 13618.0
         },
         {
           "period": "2015-09",
           "actual": 8181.2,
-          "fitted": 13641.9
+          "fitted": 13639.4
         },
         {
           "period": "2015-10",
           "actual": 8554.3,
-          "fitted": 13602.3
+          "fitted": 13599.8
         },
         {
           "period": "2015-11",
           "actual": 8320.6,
-          "fitted": 12964.5
+          "fitted": 12962.1
         },
         {
           "period": "2015-12",
           "actual": 8338.1,
-          "fitted": 12953.2
+          "fitted": 12950.8
         },
         {
           "period": "2016-01",
           "actual": 8145.2,
-          "fitted": 12971.6
+          "fitted": 12969.1
         },
         {
           "period": "2016-02",
           "actual": 8411.2,
-          "fitted": 12589.7
+          "fitted": 12587.4
         },
         {
           "period": "2016-03",
           "actual": 8744.8,
-          "fitted": 12447.5
+          "fitted": 12445.2
         },
         {
           "period": "2016-04",
           "actual": 8377.9,
-          "fitted": 12477.4
+          "fitted": 12475.1
         },
         {
           "period": "2016-05",
           "actual": 8535.6,
-          "fitted": 11665.3
+          "fitted": 11663.2
         },
         {
           "period": "2016-06",
           "actual": 8666.6,
-          "fitted": 11669.0
+          "fitted": 11666.8
         },
         {
           "period": "2016-07",
           "actual": 8984.4,
-          "fitted": 11661.3
+          "fitted": 11659.2
         },
         {
           "period": "2016-08",
           "actual": 9068.9,
-          "fitted": 11076.6
+          "fitted": 11074.5
         },
         {
           "period": "2016-09",
           "actual": 9166.9,
-          "fitted": 11092.6
+          "fitted": 11090.6
         },
         {
           "period": "2016-10",
           "actual": 9290.1,
-          "fitted": 11119.4
+          "fitted": 11117.4
         },
         {
           "period": "2016-11",
           "actual": 9240.7,
-          "fitted": 11570.3
+          "fitted": 11568.1
         },
         {
           "period": "2016-12",
           "actual": 9253.5,
-          "fitted": 11719.6
+          "fitted": 11717.5
         },
         {
           "period": "2017-01",
           "actual": 9448.0,
-          "fitted": 11717.6
+          "fitted": 11715.4
         },
         {
           "period": "2017-02",
           "actual": 9750.5,
-          "fitted": 11902.1
+          "fitted": 11899.9
         },
         {
           "period": "2017-03",
           "actual": 9811.5,
-          "fitted": 12742.8
+          "fitted": 12740.4
         },
         {
           "period": "2017-04",
           "actual": 9872.0,
-          "fitted": 12853.3
+          "fitted": 12850.9
         },
         {
           "period": "2017-05",
           "actual": 10040.7,
-          "fitted": 13406.9
+          "fitted": 13404.4
         },
         {
           "period": "2017-06",
           "actual": 10395.1,
-          "fitted": 13400.9
+          "fitted": 13398.4
         },
         {
           "period": "2017-07",
           "actual": 10427.3,
-          "fitted": 13294.8
+          "fitted": 13292.4
         },
         {
           "period": "2017-08",
           "actual": 10585.8,
-          "fitted": 13604.8
+          "fitted": 13602.2
         },
         {
           "period": "2017-09",
           "actual": 10383.9,
-          "fitted": 13596.0
+          "fitted": 13593.5
         },
         {
           "period": "2017-10",
           "actual": 10793.8,
-          "fitted": 13523.0
+          "fitted": 13520.5
         },
         {
           "period": "2017-11",
           "actual": 10560.4,
-          "fitted": 14246.4
+          "fitted": 14243.7
         },
         {
           "period": "2017-12",
           "actual": 10642.9,
-          "fitted": 14211.0
+          "fitted": 14208.3
         },
         {
           "period": "2018-01",
           "actual": 11103.8,
-          "fitted": 14200.7
+          "fitted": 14198.0
         },
         {
           "period": "2018-02",
           "actual": 10815.5,
-          "fitted": 14187.7
+          "fitted": 14185.1
         },
         {
           "period": "2018-03",
           "actual": 10919.5,
-          "fitted": 14655.1
+          "fitted": 14652.4
         },
         {
           "period": "2018-04",
           "actual": 10657.9,
-          "fitted": 14508.9
+          "fitted": 14506.2
         },
         {
           "period": "2018-05",
           "actual": 10875.0,
-          "fitted": 15169.9
+          "fitted": 15167.1
         },
         {
           "period": "2018-06",
           "actual": 10836.9,
-          "fitted": 15157.2
+          "fitted": 15154.4
         },
         {
           "period": "2018-07",
           "actual": 11057.5,
-          "fitted": 15201.4
+          "fitted": 15198.6
         },
         {
           "period": "2018-08",
           "actual": 11063.9,
-          "fitted": 15856.5
+          "fitted": 15853.6
         },
         {
           "period": "2018-09",
           "actual": 11006.3,
-          "fitted": 15795.6
+          "fitted": 15792.7
         },
         {
           "period": "2018-10",
           "actual": 9802.1,
-          "fitted": 15399.1
+          "fitted": 15396.3
         },
         {
           "period": "2018-11",
           "actual": 9888.0,
-          "fitted": 15292.8
+          "fitted": 15290.0
         },
         {
           "period": "2018-12",
           "actual": 9727.4,
-          "fitted": 15965.5
+          "fitted": 15962.5
         },
         {
           "period": "2019-01",
           "actual": 9932.3,
-          "fitted": 15963.5
+          "fitted": 15960.5
         },
         {
           "period": "2019-02",
           "actual": 10389.2,
-          "fitted": 15810.7
+          "fitted": 15807.7
         },
         {
           "period": "2019-03",
           "actual": 10641.0,
-          "fitted": 14619.2
+          "fitted": 14616.5
         },
         {
           "period": "2019-04",
           "actual": 10967.7,
-          "fitted": 14635.3
+          "fitted": 14632.6
         },
         {
           "period": "2019-05",
           "actual": 10498.5,
-          "fitted": 13858.8
+          "fitted": 13856.3
         },
         {
           "period": "2019-06",
           "actual": 10730.8,
-          "fitted": 13859.3
+          "fitted": 13856.7
         },
         {
           "period": "2019-07",
           "actual": 10823.8,
-          "fitted": 13817.2
+          "fitted": 13814.7
         },
         {
           "period": "2019-08",
           "actual": 10618.0,
-          "fitted": 13083.3
+          "fitted": 13080.8
         },
         {
           "period": "2019-09",
           "actual": 10829.7,
-          "fitted": 13074.5
+          "fitted": 13072.0
         },
         {
           "period": "2019-10",
           "actual": 11358.7,
-          "fitted": 13014.3
+          "fitted": 13011.9
         },
         {
           "period": "2019-11",
           "actual": 11489.6,
-          "fitted": 12826.9
+          "fitted": 12824.5
         },
         {
           "period": "2019-12",
           "actual": 11997.1,
-          "fitted": 12818.6
+          "fitted": 12816.2
         },
         {
           "period": "2020-01",
           "actual": 11495.1,
-          "fitted": 12853.6
+          "fitted": 12851.3
         },
         {
           "period": "2020-02",
           "actual": 11292.2,
-          "fitted": 12790.9
+          "fitted": 12788.5
         },
         {
           "period": "2020-03",
           "actual": 9708.1,
-          "fitted": 12905.1
+          "fitted": 12902.7
         },
         {
           "period": "2020-04",
           "actual": 10992.1,
-          "fitted": 12883.7
+          "fitted": 12881.3
         },
         {
           "period": "2020-05",
           "actual": 10942.2,
-          "fitted": 12327.7
+          "fitted": 12325.4
         },
         {
           "period": "2020-06",
           "actual": 11621.2,
-          "fitted": 12316.3
+          "fitted": 12314.0
         },
         {
           "period": "2020-07",
           "actual": 12664.8,
-          "fitted": 12363.3
+          "fitted": 12361.0
         },
         {
           "period": "2020-08",
           "actual": 12591.5,
-          "fitted": 12743.9
+          "fitted": 12741.5
         },
         {
           "period": "2020-09",
           "actual": 12515.6,
-          "fitted": 12759.7
+          "fitted": 12757.3
         },
         {
           "period": "2020-10",
           "actual": 12546.3,
-          "fitted": 12929.7
+          "fitted": 12927.3
         },
         {
           "period": "2020-11",
           "actual": 13722.9,
-          "fitted": 13882.3
+          "fitted": 13879.7
         },
         {
           "period": "2020-12",
           "actual": 14732.5,
-          "fitted": 13771.0
+          "fitted": 13768.4
         },
         {
           "period": "2021-01",
           "actual": 15138.3,
-          "fitted": 13762.7
+          "fitted": 13760.2
         },
         {
           "period": "2021-02",
           "actual": 15953.8,
-          "fitted": 14225.8
+          "fitted": 14223.1
         },
         {
           "period": "2021-03",
           "actual": 16431.1,
-          "fitted": 15862.2
+          "fitted": 15859.2
         },
         {
           "period": "2021-04",
           "actual": 17566.7,
-          "fitted": 16075.3
+          "fitted": 16072.3
         },
         {
           "period": "2021-05",
           "actual": 17068.4,
-          "fitted": 20016.9
+          "fitted": 20013.2
         },
         {
           "period": "2021-06",
           "actual": 17755.5,
-          "fitted": 19982.1
+          "fitted": 19978.4
         },
         {
           "period": "2021-07",
           "actual": 17247.4,
-          "fitted": 20024.6
+          "fitted": 20020.9
         },
         {
           "period": "2021-08",
           "actual": 17490.3,
-          "fitted": 23059.5
+          "fitted": 23055.2
         },
         {
           "period": "2021-09",
           "actual": 16934.8,
-          "fitted": 23023.9
+          "fitted": 23019.6
         },
         {
           "period": "2022-02",
           "actual": 17652.2,
-          "fitted": 25975.2
+          "fitted": 25970.4
         },
         {
           "period": "2022-03",
           "actual": 17693.5,
-          "fitted": 27507.2
+          "fitted": 27502.1
         },
         {
           "period": "2022-04",
           "actual": 16592.2,
-          "fitted": 27644.9
+          "fitted": 27639.8
         },
         {
           "period": "2022-05",
           "actual": 16807.8,
-          "fitted": 28573.3
+          "fitted": 28568.0
         },
         {
           "period": "2022-06",
           "actual": 14825.7,
-          "fitted": 28545.7
+          "fitted": 28540.4
         },
         {
           "period": "2022-07",
           "actual": 15000.1,
-          "fitted": 28722.8
+          "fitted": 28717.5
         },
         {
           "period": "2022-08",
           "actual": 15095.4,
-          "fitted": 28826.1
+          "fitted": 28820.7
         },
         {
           "period": "2022-09",
           "actual": 13424.6,
-          "fitted": 28820.2
+          "fitted": 28814.9
         },
         {
           "period": "2022-10",
           "actual": 12949.8,
-          "fitted": 28837.2
+          "fitted": 28831.8
         },
         {
           "period": "2022-11",
           "actual": 14879.5,
-          "fitted": 28491.9
+          "fitted": 28486.6
         },
         {
           "period": "2022-12",
           "actual": 14137.7,
-          "fitted": 28452.4
+          "fitted": 28447.1
         },
         {
           "period": "2023-01",
           "actual": 15265.2,
-          "fitted": 28423.5
+          "fitted": 28418.2
         },
         {
           "period": "2023-02",
           "actual": 15503.8,
-          "fitted": 28412.4
+          "fitted": 28407.1
         },
         {
           "period": "2023-03",
           "actual": 15868.1,
-          "fitted": 25136.6
+          "fitted": 25131.9
         },
         {
           "period": "2023-04",
           "actual": 15579.2,
-          "fitted": 25000.9
+          "fitted": 24996.3
         },
         {
           "period": "2023-05",
           "actual": 16579.0,
-          "fitted": 21492.1
+          "fitted": 21488.1
         },
         {
           "period": "2023-06",
           "actual": 16915.5,
-          "fitted": 21488.7
+          "fitted": 21484.7
         },
         {
           "period": "2023-07",
           "actual": 17145.4,
-          "fitted": 21339.9
+          "fitted": 21336.0
         },
         {
           "period": "2023-08",
           "actual": 16634.5,
-          "fitted": 19227.6
+          "fitted": 19224.1
         },
         {
           "period": "2023-09",
           "actual": 16353.7,
-          "fitted": 19221.8
+          "fitted": 19218.3
         },
         {
           "period": "2023-10",
           "actual": 16001.3,
-          "fitted": 19086.6
+          "fitted": 19083.0
         },
         {
           "period": "2023-11",
           "actual": 17433.8,
-          "fitted": 17799.9
+          "fitted": 17796.6
         },
         {
           "period": "2023-12",
           "actual": 17930.8,
-          "fitted": 17752.5
+          "fitted": 17749.3
         },
         {
           "period": "2024-01",
           "actual": 17889.6,
-          "fitted": 17669.9
+          "fitted": 17666.6
         },
         {
           "period": "2024-02",
           "actual": 18966.8,
-          "fitted": 17273.4
+          "fitted": 17270.2
         },
         {
           "period": "2024-03",
           "actual": 20294.5,
-          "fitted": 18034.8
+          "fitted": 18031.5
         },
         {
           "period": "2024-04",
           "actual": 20396.6,
-          "fitted": 18018.3
+          "fitted": 18015.0
         },
         {
           "period": "2024-05",
           "actual": 21174.2,
-          "fitted": 19748.1
+          "fitted": 19744.5
         },
         {
           "period": "2024-06",
           "actual": 23032.2,
-          "fitted": 19737.9
+          "fitted": 19734.2
         },
         {
           "period": "2024-07",
           "actual": 22199.3,
-          "fitted": 19702.4
+          "fitted": 19698.7
         },
         {
           "period": "2024-08",
           "actual": 22268.1,
-          "fitted": 21447.6
+          "fitted": 21443.6
         },
         {
           "period": "2024-09",
           "actual": 22224.5,
-          "fitted": 21435.2
+          "fitted": 21431.2
         },
         {
           "period": "2024-10",
           "actual": 22820.4,
-          "fitted": 21426.8
+          "fitted": 21422.9
         },
         {
           "period": "2024-11",
           "actual": 22262.5,
-          "fitted": 22685.7
+          "fitted": 22681.5
         },
         {
           "period": "2024-12",
           "actual": 23035.1,
-          "fitted": 22624.0
+          "fitted": 22619.8
         },
         {
           "period": "2025-01",
           "actual": 23525.4,
-          "fitted": 22616.9
+          "fitted": 22612.7
         },
         {
           "period": "2025-02",
           "actual": 23053.2,
-          "fitted": 23560.3
+          "fitted": 23555.9
         },
         {
           "period": "2025-03",
           "actual": 20695.9,
-          "fitted": 25043.5
+          "fitted": 25038.9
         },
         {
           "period": "2025-04",
           "actual": 20235.0,
-          "fitted": 25051.2
+          "fitted": 25046.6
         },
         {
           "period": "2025-05",
           "actual": 21347.3,
-          "fitted": 26180.2
+          "fitted": 26175.4
         },
         {
           "period": "2025-06",
           "actual": 22256.0,
-          "fitted": 26174.0
+          "fitted": 26169.2
         },
         {
           "period": "2025-07",
           "actual": 23542.5,
-          "fitted": 26060.1
+          "fitted": 26055.2
         },
         {
           "period": "2025-08",
           "actual": 24233.1,
-          "fitted": 25272.6
+          "fitted": 25267.9
         },
         {
           "period": "2025-09",
           "actual": 25820.5,
-          "fitted": 25264.8
+          "fitted": 25260.1
         },
         {
           "period": "2025-11",
           "actual": 27626.5,
-          "fitted": 26091.7
+          "fitted": 26086.9
         },
         {
           "period": "2025-12",
           "actual": 28963.6,
-          "fitted": 26082.3
+          "fitted": 26077.4
         },
         {
           "period": "2026-01",
           "actual": 32063.8,
-          "fitted": 25946.4
+          "fitted": 25941.6
         },
         {
           "period": "2026-02",
           "actual": 35414.5,
-          "fitted": 26967.2
+          "fitted": 26962.2
         },
         {
           "period": "2026-03",
           "actual": 31723.0,
-          "fitted": 27433.0
+          "fitted": 27427.9
         },
         {
           "period": "2026-04",
           "actual": 38926.6,
-          "fitted": 27827.6
+          "fitted": 27822.4
         },
         {
           "period": "2026-05",
           "actual": 44732.9,
-          "fitted": 30369.1
+          "fitted": 30363.4
         },
         {
           "period": "2026-06",
           "actual": 46125.9,
-          "fitted": 30349.1
+          "fitted": 30343.5
         },
         {
           "period": "2026-07",
           "actual": 43119.8,
-          "fitted": 30930.9
+          "fitted": 30925.2
         },
         {
           "period": "2026-08",
           "actual": 46128.5,
-          "fitted": 37648.3
+          "fitted": 37641.3
         },
         {
           "period": "2026-09",
           "actual": 47940.1,
-          "fitted": 37572.3
+          "fitted": 37565.4
         },
         {
           "period": "2026-10",
           "actual": 45211.8,
-          "fitted": 37936.6
+          "fitted": 37929.6
+        },
+        {
+          "period": "2026-11",
+          "actual": 41119.6,
+          "fitted": 42918.3
         }
       ]
     },
@@ -25603,6 +25616,10 @@
     {
       "period": "2026-10",
       "pe_ratio": 24.92
+    },
+    {
+      "period": "2026-11",
+      "pe_ratio": 20.03
     }
   ]
 }
