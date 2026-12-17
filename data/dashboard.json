@@ -12459,14 +12459,10 @@
       },
       {
         "period": "2026-12",
-        "close": 36866.5
+        "close": 38267.2
       }
     ],
     "daily_recent": [
-      {
-        "date": "2025-11-20",
-        "close": 27426.36
-      },
       {
         "date": "2025-11-21",
         "close": 26434.94
@@ -13502,6 +13498,10 @@
       {
         "date": "2026-12-16",
         "close": 36866.52
+      },
+      {
+        "date": "2026-12-17",
+        "close": 38267.23
       }
     ]
   },
@@ -14224,7 +14224,7 @@
     },
     {
       "period": "2026-12",
-      "net_ntd_100m": -1192.3
+      "net_ntd_100m": -1288.5
     }
   ],
   "fx_usdtwd": [
@@ -15234,7 +15234,7 @@
     },
     {
       "period": "2026-12",
-      "usdtwd": 33.1
+      "usdtwd": 33.12
     }
   ],
   "pmi_outlook": [
@@ -15264,7 +15264,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-16T19:15:29Z",
+    "generated_at": "2026-12-17T15:34:55Z",
     "warnings": [
       "pmi_outlook：本次未能自動擷取到最新一期數值，已沿用前次資料（來源網頁格式可能變動）"
     ],
@@ -15324,32 +15324,32 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 22.5,
-    "rating": "extreme fear",
-    "timestamp": "2026-12-16T19:11:10+00:00",
-    "previous_close": 22.1,
-    "previous_1_week": 27.9,
-    "previous_1_month": 31.1,
-    "previous_1_year": 46.4,
+    "score": 30.5,
+    "rating": "fear",
+    "timestamp": "2026-12-17T15:33:34+00:00",
+    "previous_close": 22.6,
+    "previous_1_week": 24.5,
+    "previous_1_month": 26.0,
+    "previous_1_year": 37.7,
     "components": {
       "market_momentum": {
-        "score": 2.6,
+        "score": 6.8,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 33.4,
+        "score": 36.4,
         "rating": "fear"
       },
       "stock_price_breadth": {
-        "score": 38.8,
+        "score": 38,
         "rating": "fear"
       },
       "put_call_options": {
-        "score": 8.4,
-        "rating": "extreme fear"
+        "score": 26.6,
+        "rating": "fear"
       },
       "junk_bond_demand": {
-        "score": 9.8,
+        "score": 13.4,
         "rating": "extreme fear"
       },
       "market_volatility": {
@@ -15357,15 +15357,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 14.4,
-        "rating": "extreme fear"
+        "score": 42.4,
+        "rating": "fear"
       }
     },
     "historical": [
-      {
-        "date": "2025-12-16",
-        "score": 46.4
-      },
       {
         "date": "2025-12-17",
         "score": 37.7
@@ -16368,54 +16364,58 @@
       },
       {
         "date": "2026-12-16",
-        "score": 22.5
+        "score": 28.2
       },
       {
-        "date": "2026-12-16",
-        "score": 22.5
+        "date": "2026-12-17",
+        "score": 30.5
+      },
+      {
+        "date": "2026-12-17",
+        "score": 30.5
       }
     ]
   },
   "taiwan_fear_greed": {
-    "score": 19.8,
-    "rating": "extreme fear",
+    "score": 29.1,
+    "rating": "fear",
     "components_available": 7,
     "components_total": 7,
     "components": {
       "momentum": {
         "score": 0.0,
-        "vs_ma125_pct": -17.05
+        "vs_ma125_pct": -13.79
       },
       "strength": {
-        "score": 9.8,
+        "score": 28.0,
         "status": "accumulating",
-        "days_collected": 77,
+        "days_collected": 78,
         "days_needed": 250,
-        "new_highs": 12,
-        "new_lows": 110
+        "new_highs": 23,
+        "new_lows": 59
       },
       "put_call": {
-        "score": 56.8,
-        "put_call_ratio_pct": 93.18,
-        "date": "2026-12-16"
+        "score": 49.8,
+        "put_call_ratio_pct": 100.21,
+        "date": "2026-12-17"
       },
       "capital_flow": {
         "score": 0.0,
-        "net_20d_100m": -4006.0
+        "net_20d_100m": -3859.1
       },
       "volatility": {
         "score": 0.0,
-        "realized_vol_annualized_pct": 59.8
+        "realized_vol_annualized_pct": 59.6
       },
       "safe_haven": {
-        "score": 0.0,
-        "taiex_20d_pct": -8.28,
-        "bond_20d_pct": 2.63
+        "score": 44.1,
+        "taiex_20d_pct": -0.42,
+        "bond_20d_pct": 0.76
       },
       "breadth": {
-        "score": 71.8,
-        "advances": 715,
-        "declines": 281
+        "score": 81.7,
+        "advances": 841,
+        "declines": 189
       }
     },
     "historical": [
@@ -16726,6 +16726,10 @@
       {
         "date": "2026-12-16",
         "score": 19.8
+      },
+      {
+        "date": "2026-12-17",
+        "score": 29.1
       }
     ]
   },
