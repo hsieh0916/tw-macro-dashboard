@@ -15264,7 +15264,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-18T15:33:52Z",
+    "generated_at": "2026-12-19T14:51:25Z",
     "warnings": [
       "pmi_outlook：本次未能自動擷取到最新一期數值，已沿用前次資料（來源網頁格式可能變動）"
     ],
@@ -15324,24 +15324,24 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 40.0,
+    "score": 40.4,
     "rating": "fear",
-    "timestamp": "2026-12-18T15:30:18+00:00",
+    "timestamp": "2026-12-18T23:59:51+00:00",
     "previous_close": 32.0,
     "previous_1_week": 27.8,
     "previous_1_month": 29.9,
     "previous_1_year": 42.4,
     "components": {
       "market_momentum": {
-        "score": 12.2,
+        "score": 14,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 42.2,
+        "score": 41.8,
         "rating": "fear"
       },
       "stock_price_breadth": {
-        "score": 42,
+        "score": 41.8,
         "rating": "fear"
       },
       "put_call_options": {
@@ -15349,7 +15349,7 @@
         "rating": "fear"
       },
       "junk_bond_demand": {
-        "score": 13.8,
+        "score": 13.4,
         "rating": "extreme fear"
       },
       "market_volatility": {
@@ -15357,15 +15357,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 91.6,
+        "score": 93.6,
         "rating": "extreme greed"
       }
     },
     "historical": [
-      {
-        "date": "2025-12-18",
-        "score": 42.4
-      },
       {
         "date": "2025-12-19",
         "score": 44.2
@@ -16368,11 +16364,11 @@
       },
       {
         "date": "2026-12-18",
-        "score": 40
+        "score": 40.4
       },
       {
         "date": "2026-12-18",
-        "score": 40.0
+        "score": 40.4
       }
     ]
   },
