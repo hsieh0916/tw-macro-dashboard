@@ -12477,14 +12477,10 @@
       },
       {
         "period": "2026-12",
-        "close": 39075.9
+        "close": 38835.3
       }
     ],
     "daily_recent": [
-      {
-        "date": "2025-12-03",
-        "close": 27793.04
-      },
       {
         "date": "2025-12-04",
         "close": 27795.71
@@ -13520,6 +13516,10 @@
       {
         "date": "2026-12-30",
         "close": 39075.91
+      },
+      {
+        "date": "2026-12-31",
+        "close": 38835.27
       }
     ]
   },
@@ -14242,7 +14242,7 @@
     },
     {
       "period": "2026-12",
-      "net_ntd_100m": -298.9
+      "net_ntd_100m": -513.6
     }
   ],
   "fx_usdtwd": [
@@ -15252,7 +15252,7 @@
     },
     {
       "period": "2026-12",
-      "usdtwd": 33.06
+      "usdtwd": 33.09
     }
   ],
   "pmi_outlook": [
@@ -15282,7 +15282,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-30T16:47:24Z",
+    "generated_at": "2026-12-31T16:57:24Z",
     "warnings": [
       "pmi_outlook：本次未能自動擷取到最新一期數值，已沿用前次資料（來源網頁格式可能變動）"
     ],
@@ -15342,32 +15342,32 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 45.8,
-    "rating": "neutral",
-    "timestamp": "2026-12-30T16:42:59+00:00",
-    "previous_close": 49.2,
-    "previous_1_week": 51.7,
+    "score": 39.3,
+    "rating": "fear",
+    "timestamp": "2026-12-31T16:51:43+00:00",
+    "previous_close": 44.4,
+    "previous_1_week": 52.4,
     "previous_1_month": 30.0,
-    "previous_1_year": 46.1,
+    "previous_1_year": 43.3,
     "components": {
       "market_momentum": {
-        "score": 16.2,
+        "score": 12.4,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 52.4,
+        "score": 46.2,
         "rating": "neutral"
       },
       "stock_price_breadth": {
-        "score": 75.6,
-        "rating": "extreme greed"
-      },
-      "put_call_options": {
-        "score": 69.4,
+        "score": 71,
         "rating": "greed"
       },
+      "put_call_options": {
+        "score": 39.6,
+        "rating": "fear"
+      },
       "junk_bond_demand": {
-        "score": 14,
+        "score": 20.2,
         "rating": "extreme fear"
       },
       "market_volatility": {
@@ -15375,15 +15375,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 42.6,
+        "score": 36.4,
         "rating": "fear"
       }
     },
     "historical": [
-      {
-        "date": "2025-12-30",
-        "score": 46.1
-      },
       {
         "date": "2025-12-31",
         "score": 43.3
@@ -16386,40 +16382,44 @@
       },
       {
         "date": "2026-12-30",
-        "score": 45.7
+        "score": 47.2
       },
       {
-        "date": "2026-12-30",
-        "score": 45.8
+        "date": "2026-12-31",
+        "score": 39.5
+      },
+      {
+        "date": "2026-12-31",
+        "score": 39.3
       }
     ]
   },
   "taiwan_fear_greed": {
-    "score": 38.2,
+    "score": 33.7,
     "rating": "fear",
     "components_available": 7,
     "components_total": 7,
     "components": {
       "momentum": {
         "score": 0.0,
-        "vs_ma125_pct": -10.98
+        "vs_ma125_pct": -11.41
       },
       "strength": {
-        "score": 68.2,
+        "score": 65.0,
         "status": "accumulating",
-        "days_collected": 86,
+        "days_collected": 87,
         "days_needed": 250,
-        "new_highs": 30,
-        "new_lows": 14
+        "new_highs": 39,
+        "new_lows": 21
       },
       "put_call": {
-        "score": 76.8,
-        "put_call_ratio_pct": 73.16,
-        "date": "2026-12-30"
+        "score": 48.8,
+        "put_call_ratio_pct": 101.25,
+        "date": "2026-12-31"
       },
       "capital_flow": {
-        "score": 44.7,
-        "net_20d_100m": -316.5
+        "score": 41.2,
+        "net_20d_100m": -528.5
       },
       "volatility": {
         "score": 0.0,
@@ -16427,13 +16427,13 @@
       },
       "safe_haven": {
         "score": 23.4,
-        "taiex_20d_pct": -5.93,
-        "bond_20d_pct": -0.61
+        "taiex_20d_pct": -5.86,
+        "bond_20d_pct": -0.54
       },
       "breadth": {
-        "score": 54.2,
-        "advances": 521,
-        "declines": 441
+        "score": 57.3,
+        "advances": 554,
+        "declines": 412
       }
     },
     "historical": [
@@ -16780,6 +16780,10 @@
       {
         "date": "2026-12-30",
         "score": 38.2
+      },
+      {
+        "date": "2026-12-31",
+        "score": 33.7
       }
     ]
   },
@@ -24815,6 +24819,10 @@
     {
       "date": "2026-12-24",
       "total_market_cap_100m": 1247602.6
+    },
+    {
+      "date": "2026-12-31",
+      "total_market_cap_100m": 1273703.6
     }
   ],
   "pe_history": [
