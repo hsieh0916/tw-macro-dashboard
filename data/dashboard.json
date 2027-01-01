@@ -15282,9 +15282,10 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-31T16:57:24Z",
+    "generated_at": "2027-01-01T17:04:10Z",
     "warnings": [
-      "pmi_outlook：本次未能自動擷取到最新一期數值，已沿用前次資料（來源網頁格式可能變動）"
+      "pmi_outlook：本次未能自動擷取到最新一期數值，已沿用前次資料（來源網頁格式可能變動）",
+      "taiwan_fear_greed：僅 6/7 個分項本次成功計算，其餘沿用/留空"
     ],
     "sources": {
       "gdp": {
@@ -15342,32 +15343,32 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 39.3,
+    "score": 40.7,
     "rating": "fear",
-    "timestamp": "2026-12-31T16:51:43+00:00",
-    "previous_close": 44.4,
+    "timestamp": "2027-01-01T01:00:00+00:00",
+    "previous_close": 40.8,
     "previous_1_week": 52.4,
-    "previous_1_month": 30.0,
+    "previous_1_month": 32.5,
     "previous_1_year": 43.3,
     "components": {
       "market_momentum": {
-        "score": 12.4,
+        "score": 13.6,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 46.2,
-        "rating": "neutral"
+        "score": 45,
+        "rating": "fear"
       },
       "stock_price_breadth": {
-        "score": 71,
+        "score": 71.2,
         "rating": "greed"
       },
       "put_call_options": {
-        "score": 39.6,
-        "rating": "fear"
+        "score": 47.8,
+        "rating": "neutral"
       },
       "junk_bond_demand": {
-        "score": 20.2,
+        "score": 16.2,
         "rating": "extreme fear"
       },
       "market_volatility": {
@@ -15375,15 +15376,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 36.4,
+        "score": 41,
         "rating": "fear"
       }
     },
     "historical": [
-      {
-        "date": "2025-12-31",
-        "score": 43.3
-      },
       {
         "date": "2026-01-02",
         "score": 45.2
@@ -16386,18 +16383,22 @@
       },
       {
         "date": "2026-12-31",
-        "score": 39.5
+        "score": 40.7
       },
       {
-        "date": "2026-12-31",
-        "score": 39.3
+        "date": "2027-01-01",
+        "score": 40.7
+      },
+      {
+        "date": "2027-01-01",
+        "score": 40.7
       }
     ]
   },
   "taiwan_fear_greed": {
-    "score": 33.7,
+    "score": 31.2,
     "rating": "fear",
-    "components_available": 7,
+    "components_available": 6,
     "components_total": 7,
     "components": {
       "momentum": {
@@ -16412,11 +16413,7 @@
         "new_highs": 39,
         "new_lows": 21
       },
-      "put_call": {
-        "score": 48.8,
-        "put_call_ratio_pct": 101.25,
-        "date": "2026-12-31"
-      },
+      "put_call": null,
       "capital_flow": {
         "score": 41.2,
         "net_20d_100m": -528.5
@@ -16783,7 +16780,7 @@
       },
       {
         "date": "2026-12-31",
-        "score": 33.7
+        "score": 31.2
       }
     ]
   },
